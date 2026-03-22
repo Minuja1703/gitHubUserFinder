@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GitHub User Search</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <h1 class="heading text-white">GitHub User Finder</h1>
+    <div class="input-section">
+      <div class="input-group">
+        <input
+          type="text"
+          class="form-control"
+          placeholder="Enter GitHub Username"
+          aria-label="Username"
+          aria-describedby="addon-wrapping"
+          id="username"
+        />
+        <button type="button" class="btn btn-warning" id="srchBtn">
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="showUser d-none justify-content-center">
+      <div class="card" style="width: 18rem">
+        <img
+          src=""
+          class="card-img-top"
+          alt="Profile picture not found."
+          id="profileImg"
+        />
+        <ul class="list-group list-group-flush">
+          <li class="list-group-item">
+            Username: <span id="usernameShow"></span>
+          </li>
+          <li class="list-group-item">
+            Public Repos Count: <span id="repoCnt"></span>
+          </li>
+          <li class="list-group-item">
+            Followers Count: <span id="followersCnt"></span>
+          </li>
+          <li class="list-group-item">
+            Following Count: <span id="followingCnt"></span>
+          </li>
+        </ul>
+        <div class="card-body text-center">
+          <a href="#" class="btn btn-primary" id="profileLink">Visit Profile</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="noUser" style="display: none">
+      User not found
+      <i class="fa-solid fa-circle-xmark fa-lg" style="color: red"></i>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

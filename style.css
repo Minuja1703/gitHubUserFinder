@@ -1,0 +1,53 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 18px;
+}
+
+body {
+  background: url("./images/photo-1618401471353-b98afee0b2eb.jpeg") no-repeat
+    center center;
+  background-size: cover;
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+.heading {
+  text-align: center;
+  margin: 50px;
+}
+
+.input-section {
+  width: 500px;
+  margin: 0 auto;
+}
+
+.showUser,
+.noUser {
+  width: 18rem;
+  margin: 2rem auto;
+}
+
+.noUser {
+  background-color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 20px;
+}
+
+@media (max-width: 576px) {
+  .heading {
+    margin: 30px 10px;
+  }
+
+  .input-section {
+    width: 90%;
+  }
+
+  .showUser,
+  .noUser {
+    width: 90%;
+  }
+}
